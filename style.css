@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Zalando+Sans+SemiExpanded:ital,wght@0,200..900;1,200..900&display=swap');
+
+html,body{
+    font-family: 'Zalando'sans-serif;
+    height: 100%;
+    width: 100%;
+}
+.button{
+    padding: 20px;
+    margin: 0 3px;
+    border: 2px solid black;
+    border-radius: 9px;
+    cursor: pointer;
+    width: 66px;
+    background:rgb(255, 255, 253);
+    font-size: 20px;
+}
+.row{
+    margin: 8px 0;
+}
+.row input{
+    margin: 0;
+    padding: 10px 11px;
+    border: 2px solid black;
+    border-radius: 5px;
+    font-size: 20px;
+    width: 283px;
+    box-shadow: 2px solid #3333;
+    background: rgb(247, 244, 200);
+    color :black;
+    
+}

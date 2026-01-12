@@ -1,0 +1,22 @@
+.text-center{
+    text-align: center;
+}
+.bg-yellow{
+    background: rgb(54, 75, 132);
+
+}
+.max-auto{
+    margin: auto;
+}
+/* .m-w-20{
+    max-width: 20vw;
+} */
+.flex {
+    display: flex;
+}
+.flex-col{
+    flex-direction: column;
+}
+.items-center{
+    align-items: center;
+}
